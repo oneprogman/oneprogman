@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.page {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+.first {
+  background-color: #004643;
+}
+
+header {
+  color: #fffffe;
+  font-size: 1.25rem;
+}
+
+/* nav li {
+  display: inline;
+} */
+
+/* .half {
+  width: 50%;
+} */
+
+.punchline {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(0%, -50%);
+}
+
+.punchline h1 {
+  color: #fffffe;
+  font-size: 4rem;
+}
+
+.punchline h2 {
+  color: #abd1c6;
+  font-size: 2rem;
+}
+
+/* .character {
+  text-align: center;
+} */
+
+.character img {
+  height: 600px;
+}
+
+.character {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+}
+
+.second {
+  background-color: #1572a1;
+  overflow: hidden;
+}
+
+.second h2 {
+  color: #fffffe;
+  font-size: 4rem;
+}
+
+.second p {
+  color: #fff3ec;
+  margin: 2rem;
+  margin-left: 0;
+  margin-bottom: 0;
+}
+
+.second section {
+  padding: 5% 10% 0% 10%;
+}
+
+.hobby {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 0%);
+  width: 80%;
+  /* padding: 0% 10% 0% 10%; */
+}
+
+.hobby img {
+  width: 24%;
+}
+
+.third {
+  background-color: #54bab9;
+  overflow: hidden;
+}
+
+.third h2 {
+  color: #fffffe;
+  font-size: 4rem;
+  margin-left: 5%;
+  text-transform: uppercase;
+}
+
+.third img {
+  width: 25%;
+  margin-left: 5%;
+}
